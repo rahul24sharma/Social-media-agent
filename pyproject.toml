@@ -1,0 +1,24 @@
+[project]
+name = "social-agent"
+version = "0.1.0"
+description = "Turn long videos into captioned vertical clips for TikTok, Reels and Shorts, driven by Claude Code."
+requires-python = ">=3.10"
+dependencies = ["yt-dlp>=2025.1.1"]
+
+[project.optional-dependencies]
+transcribe = ["openai-whisper"]
+dev = ["pytest"]
+
+[project.scripts]
+sma = "social_agent.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

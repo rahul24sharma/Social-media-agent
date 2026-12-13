@@ -1,0 +1,13 @@
+# owner/repo                                     commit                                    skill paths to link (space-separated; "." = whole repo is one skill; "-" = reference only)
+AgriciDaniel/claude-shorts                       a369fad9d84287edbb8fa3ab515f268e770f683b  .
+kurbaitaev/ghost-editor                          cfb2be63b92446987227d1c49fd9870b512335f4  .
+ychoi-kr/claude-ffmpeg-skill                     b88cb5ce08337ab55c66c67674100b8de29cf232  .
+kajisho5/ffmpeg-skill                            041d3f3a8ef97c76a248ea68db72eff2271f3cf9  skills/ffmpeg-skill
+iart-ai/motion-skills                            eaa73411fc299ef205c89ada88f0d74f018378d1  skills/*
+Barty-Bart/motion-graphics                       3d83d987d658601d8a1269eb691622bdcd427335  skills/*
+mattypark/motion-graphics-skill                  5db5896235cb2894dab70a94e89d004dfc28d444  skills/*
+heygen-com/hyperframes                           2a420f0ea20690cadb6538f09d729a8be1c759e1  skills/*
+cloudai-x/threejs-skills                         0e181866f095b5f06d005133876e926515390d95  skills/*
+Impertio-Studio/three.js-claude-skill-package    6c190f0db95d6e4b77d7843d181c6d3325c09d0e  skills/source/*/*
+zhuyansen/awesome-claude-video-skills            259a1fff92d29811d8ef2d34554f4e1b6c0a5c39  -
+LPengYang/MotionClone                            8b3d937f005a90c2950c2ec96332fa5c34190c70  -

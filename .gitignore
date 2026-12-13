@@ -1,0 +1,15 @@
+.vendor/
+# third-party skills are symlinked in by scripts/install-skills.sh
+.claude/skills/*--*
+work/
+out/
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.wav
+!tests/fixtures/**
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
