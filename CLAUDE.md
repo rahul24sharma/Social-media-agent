@@ -9,3 +9,4 @@ the `sma` CLI (src/social_agent) does fetch → transcribe → render.
 - Third-party code is never committed: it stays in `.vendor/` (gitignored). To add or bump a skill repo, edit `skills.lock`.
 - Tests: `pytest` (render tests need ffmpeg; whisper is not needed for tests).
 - Media files (`work/`, `out/`, *.mp4) are gitignored; don't commit them.
+- Plugins: `.claude/settings.json` enables 7 plugins (superpowers, ui-ux-pro-max, claude-mem, context7, marketing-skills, claude-seo, taskmaster) and registers the wshobson/agents marketplace; see README.
